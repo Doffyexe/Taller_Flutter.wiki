@@ -24,7 +24,8 @@ Antes de empezar, asegurate de tener:
 2. Andá al panel de **Extensiones** (`Ctrl + Shift + X`).
 3. Buscá **Flutter** e instalá la extensión oficial (publicada por *Dart-Code* / Flutter). Esto instala automáticamente también la extensión **Dart**.
 
-![Extensión oficial de Flutter en VS Code](img/01-extension-flutter.png)
+<img width="393" height="181" alt="image" src="https://github.com/user-attachments/assets/ead30d0a-c9ad-48f9-86a7-e7ba7a7a1cad" />
+
 
 ---
 
@@ -38,7 +39,7 @@ La instalación se hace desde la propia paleta de comandos de VS Code.
 
 2. Escribí y seleccioná **`Flutter: New Project`**.
 
-   ![Paleta de comandos con Flutter: New Project](img/02-new-project.png)
+  <img width="921" height="507" alt="image" src="https://github.com/user-attachments/assets/c48ea4f4-c800-4855-8885-48759eac4df4" />
 
 3. VS Code detectará que no tenés el SDK y mostrará la opción **`Download SDK`**. Seleccionala.
 
@@ -93,109 +94,7 @@ Lo más importante es la **primera línea**. Si ves algo como:
 
 ---
 
-## 5. Crear y ejecutar tu primer proyecto (en el navegador)
-
-Como en Windows sin Android SDK la opción más rápida es la web, podés correr tu app en Chrome:
-
-1. Creá un proyecto: paleta de comandos (`Ctrl + Shift + P`) → **`Flutter: New Project`** → **`Application`** → elegí carpeta y nombre.
-2. En la terminal de VS Code, ejecutá:
-
-   ```bash
-   flutter run -d chrome
-   ```
-
-3. Se abrirá tu app en Chrome. Probá el **Hot Reload**: cambiá un texto en `lib/main.dart`, guardá y mirá cómo se actualiza al instante.
-
----
-
-## 6. (Opcional) Emulador de Android
-
-Si necesitás ver la app en un dispositivo Android virtual:
-
-1. Instalá **Android Studio** desde <https://developer.android.com/studio>. Esto instala el Android SDK y resuelve la `[X]` del paso 4.
-2. Abrí Android Studio → **Virtual Device Manager** → creá un dispositivo (por ejemplo, un Pixel).
-3. Aceptá las licencias en la terminal:
-
-   ```bash
-   flutter doctor --android-licenses
-   ```
-
-4. En VS Code, elegí el emulador en la barra de estado (abajo a la derecha) o con la paleta de comandos → **`Flutter: Launch Emulator`**.
-
----
-
-## 7. (Opcional) Previsualizar la app como iPhone y Android
-
-> **Nota técnica:** el simulador de **iOS** solo funciona en macOS (lo requiere Apple), así que **no se puede correr iOS real en Windows**. Para *visualizar* cómo se ve la app en distintos dispositivos sin un Mac, se usa el paquete `device_preview`, que dibuja la app dentro de marcos de iPhone, Android, tablets, etc. Es apariencia, no el sistema operativo real.
-
-1. Agregá el paquete:
-
-   ```bash
-   flutter pub add device_preview
-   ```
-
-2. Envolvé tu app en `lib/main.dart`:
-
-   ```dart
-   import 'package:flutter/material.dart';
-   import 'package:device_preview/device_preview.dart';
-
-   void main() {
-     runApp(
-       DevicePreview(
-         enabled: true, // poné false para ver la app a pantalla completa
-         builder: (context) => const MyApp(),
-       ),
-     );
-   }
-
-   class MyApp extends StatelessWidget {
-     const MyApp({super.key});
-
-     @override
-     Widget build(BuildContext context) {
-       return MaterialApp(
-         useInheritedMediaQuery: true,
-         locale: DevicePreview.locale(context),
-         builder: DevicePreview.appBuilder,
-         home: const Scaffold(
-           body: Center(child: Text('Hola desde varios dispositivos')),
-         ),
-       );
-     }
-   }
-   ```
-
-3. Ejecutá con `flutter run -d chrome` y usá el panel lateral para cambiar de dispositivo en vivo.
-
----
-
-## 8. Solución de problemas comunes
-
-| Problema | Solución |
-|----------|----------|
-| El comando `flutter` no se reconoce en la terminal | No se agregó al PATH o no reiniciaste VS Code. Repetí el paso 3.7 y reiniciá. |
-| Sigue apareciendo "Unable to locate Android SDK" | Normal si no instalaste Android Studio. Ignoralo si solo usás web (sección 5). |
-| `flutter doctor` marca Visual Studio con `[!]` | Solo afecta a apps nativas de Windows. No es necesario para web. |
-| La descarga del SDK se interrumpe | Verificá tu conexión y volvé a ejecutar `Flutter: New Project` → `Download SDK`. |
-| No aparece Chrome como dispositivo | Confirmá que Chrome está instalado y volvé a correr `flutter doctor`. |
-
----
-
-## 9. Referencia rápida de comandos
-
-```bash
-flutter doctor -v              # Diagnóstico del entorno
-flutter create mi_app          # Crear un proyecto nuevo
-flutter run -d chrome          # Ejecutar la app en Chrome
-flutter pub add <paquete>      # Agregar una dependencia
-flutter pub get                # Descargar dependencias del pubspec.yaml
-flutter --version              # Ver versión instalada
-```
-
----
-
-## 10. Recursos oficiales
+## 4. Recursos oficiales
 
 - Documentación: <https://docs.flutter.dev>
 - Instalación oficial: <https://docs.flutter.dev/get-started/install>
@@ -204,6 +103,6 @@ flutter --version              # Ver versión instalada
 
 ---
 
-*Manual basado en el documento original del equipo, reorganizado y ampliado para uso en el repositorio.*
+
 
 
