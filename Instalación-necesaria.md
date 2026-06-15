@@ -300,6 +300,7 @@ Si tu emulador aparece en la lista (algo como `sdk gphone64 x86 64`), ¡está li
 ### Crear el proyecto
 
 **Desde Android Studio:** **File → New → New Flutter Project** → selecciona el SDK de Flutter → elige *Application* → ponle nombre → **Create**.
+<img width="1037" height="917" alt="image" src="https://github.com/user-attachments/assets/38977249-d65e-4b42-8aae-c78e3271e2b5" />
 
 **Desde la terminal:**
 ```powershell
