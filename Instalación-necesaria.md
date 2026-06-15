@@ -291,6 +291,8 @@ flutter devices
 
 Si tu emulador aparece en la lista (algo como `sdk gphone64 x86 64`), ¡está listo! ✅
 
+**Recuerda apagar el emulador **
+
 ---
 
 ## 11. Ejecutar tu primer proyecto
