@@ -41,7 +41,7 @@ Necesitas al menos **10 GB libres**, repartidos aproximadamente así:
 ### Hardware
 
 - **Memoria RAM:** mínimo **8 GB**. Con menos, el emulador funcionará lento (más adelante hay una sección dedicada a optimizar esto).
-- **Procesador:** AMD Ryzen 5 (o su equivalente en Intel, como un Core i5) **o superior**.
+- **Procesador:** AMD Ryzen 5 serie 5000 (o su equivalente en Intel, como un Core i5) **o superior**.
 
 > 💡 **Recomendación:** si tu equipo tiene 8 GB de RAM o menos, lee con atención la [sección 12 (Optimización de RAM)](#12-optimización-de-memoria-ram) y la [sección 13 (Solución de problemas)](#13-solución-de-problemas-comunes-troubleshooting) **antes** de compilar. Te ahorrarán muchos dolores de cabeza.
 
