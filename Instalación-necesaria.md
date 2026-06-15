@@ -265,6 +265,8 @@ El emulador es un "teléfono virtual" donde correrá tu app.
 1. En Android Studio, abre el **Device Manager**:
    - **Tools → Device Manager**, o el icono de teléfono 📱 en la barra lateral derecha.
 <img width="921" height="200" alt="image" src="https://github.com/user-attachments/assets/5c5d88de-ef55-4fab-916a-bb6da8c128c7" />
+### 1.1 En algunas versiones esta acciones se encuentran en _more actions_
+<img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/08979b5f-6a70-4dc2-acd9-b34e7d8f6f28" />
 
 2. Haz clic en **+** → **Create Virtual Device**.
 <img width="846" height="335" alt="image" src="https://github.com/user-attachments/assets/e730fc70-f7d7-4722-9d28-000b9e2fdb68" />
