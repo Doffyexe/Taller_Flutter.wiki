@@ -330,6 +330,7 @@ cd prueba_ff
 Cuando termine, tu app aparecerá en el emulador. 🎉
 
 > 💡 **Hot reload:** mientras la app corre, guarda cambios y presiona `r` en la terminal (o el icono del rayo ⚡) para ver los cambios al instante sin reiniciar la app.
+---
 > 💡 **Ejecución exitosa:** Sí tu programa ejecuta, no realices el paso 12 
 ---
 
