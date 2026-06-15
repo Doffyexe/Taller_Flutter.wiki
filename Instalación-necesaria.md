@@ -89,7 +89,7 @@ Cuando termine, **cierra y vuelve a abrir PowerShell** y verifica con `git --ver
 2. Haz clic en el botón para descargar el archivo `.zip` del SDK de Flutter. *(La descarga suele tardar un par de minutos.)*
 3. Decide dónde vas a guardar Flutter. **Se recomienda una ruta sencilla, sin espacios ni caracteres especiales**, por ejemplo:
    ```
-   C:\Users\TU_USUARIO\flutter
+   C:\Users\TU_USUARIO
    ```
    > ⚠️ **Evita** carpetas como `C:\Program Files\`, porque tienen restricciones de permisos que causan errores.
 
