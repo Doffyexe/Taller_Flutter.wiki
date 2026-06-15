@@ -89,7 +89,7 @@ Cuando termine, **cierra y vuelve a abrir PowerShell** y verifica con `git --ver
 2. Haz clic en el botón para descargar el archivo `.zip` del SDK de Flutter. *(La descarga suele tardar un par de minutos.)*
 3. Decide dónde vas a guardar Flutter. **Se recomienda una ruta sencilla, sin espacios ni caracteres especiales**, por ejemplo:
    ```
-   C:\Users\TU_USUARIO
+   C:\Users\TU_USUARIO\flutter
    ```
    > ⚠️ **Evita** carpetas como `C:\Program Files\`, porque tienen restricciones de permisos que causan errores.
 
@@ -146,6 +146,13 @@ Si te muestra la versión de Flutter, ¡vas excelente! 🎉
    - **Android SDK Platform**
    - **Android Virtual Device (AVD)**
 3. Acepta las opciones por defecto y deja que termine la instalación. La primera vez que abras Android Studio, completará una configuración inicial descargando componentes; déjalo terminar.
+
+consideraciones a marcar 
+----
+<img width="1120" height="837" alt="image" src="https://github.com/user-attachments/assets/f95bc379-09a6-4c7e-8478-1b5aa0c63ad1" />
+----
+Acepta todas las licencias 
+<img width="1121" height="843" alt="image" src="https://github.com/user-attachments/assets/80da2436-ae8b-4f57-98ec-8a7dd678f706" />
 
 ---
 
