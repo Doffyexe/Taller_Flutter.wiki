@@ -325,11 +325,12 @@ cd prueba_ff
 
 - La **primera compilación** descarga dependencias y compila todo desde cero: puede tardar **de 5 a 15 minutos**. Mientras veas *"Running Gradle task 'assembleDebug'..."* y la barra de progreso moviéndose (sin errores rojos), **está trabajando bien**.
 - Las siguientes compilaciones serán mucho más rápidas (segundos o 1–2 minutos) gracias al caché.
+- En caso de generar error avance al punto 12 
 
 Cuando termine, tu app aparecerá en el emulador. 🎉
 
 > 💡 **Hot reload:** mientras la app corre, guarda cambios y presiona `r` en la terminal (o el icono del rayo ⚡) para ver los cambios al instante sin reiniciar la app.
-
+> 💡 **Ejecución exitosa:** Sí tu programa ejecuta, no realices el paso 12 
 ---
 
 ## 12. Optimización de memoria RAM
